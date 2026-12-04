@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: sofret-el-nil
+    runtime: node
+    plan: free            # للتجربة فقط: البيانات بتتمسح مع كل إعادة تشغيل. للتشغيل الحقيقي غيّرها لـ starter وأضف Disk (شوف README)
+    buildCommand: "echo no build needed"
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.0
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PHONE
+        sync: false        # رقم موبايل المدير (هتكتبه في Render)
+      - key: ADMIN_PASSWORD
+        sync: false        # كلمة مرور المدير (8 أحرف أو أكتر)
+      - key: SESSION_SECRET
+        generateValue: true

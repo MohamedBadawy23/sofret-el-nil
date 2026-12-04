@@ -1,0 +1,9 @@
+{
+  "name": "sofret-el-nil",
+  "version": "1.0.0",
+  "description": "نظام طلبات مطعم متكامل: منيو، طلبات حية، لوحة تحكم، مساعد ذكي",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server/index.js", "test": "node --test tests/api.test.js" },
+  "license": "UNLICENSED"
+}
